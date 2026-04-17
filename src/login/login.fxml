@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="295.0" prefWidth="633.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" layoutX="217.0" layoutY="25.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../Downloads/GameStop_Logo_(.png" />
+         </image>
+      </ImageView>
+      <Label alignment="CENTER" layoutX="284.0" layoutY="86.0" text="Erabiltzailea " />
+      <PasswordField layoutX="242.0" layoutY="112.0" />
+      <Label alignment="CENTER" layoutX="284.0" layoutY="148.0" prefHeight="17.0" prefWidth="66.0" text="Pasahitza" />
+      <PasswordField layoutX="242.0" layoutY="173.0" />
+      <ProgressBar layoutX="540.0" layoutY="263.0" prefHeight="18.0" prefWidth="79.0" progress="0.0" />
+      <Button layoutX="291.0" layoutY="220.0" mnemonicParsing="false" text="SARTU" />
+   </children>
+</Pane>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.paint.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="440.0" prefWidth="835.0" style="-fx-background-color: #233142;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="51.0" fitWidth="288.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1">
+         <image>
+            <Image url="@GameStop_Logo_(.png" />
+         </image>
+         <GridPane.margin>
+            <Insets top="10.0" />
+         </GridPane.margin>
+      </ImageView>
+      <MenuBar prefHeight="25.0" prefWidth="417.0" style="-fx-background-radius: 20; -fx-background-color: #f95959;" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="1">
+         <cursor>
+            <Cursor fx:constant="S_RESIZE" />
+         </cursor>
+         <menus>
+            <Menu mnemonicParsing="false" text="Inbent" />
+            <Menu mnemonicParsing="false" text="Bezro arreta" />
+            <Menu mnemonicParsing="false" text="Erab bilatu" />
+            <Menu mnemonicParsing="false" text="Bezro erregistraru" />
+         </menus>
+         <padding>
+            <Insets left="20.0" right="50.0" />
+         </padding>
+         <GridPane.margin>
+            <Insets left="40.0" right="80.0" />
+         </GridPane.margin>
+      </MenuBar>
+      <ImageView fitHeight="43.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.halignment="RIGHT" GridPane.rowIndex="1">
+         <image>
+            <Image url="@usuario.png" />
+         </image>
+         <GridPane.margin>
+            <Insets right="20.0" top="5.0" />
+         </GridPane.margin>
+      </ImageView>
+      <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #e3e3e3; -fx-background-radius: 20;" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="2" GridPane.rowSpan="2">
+         <GridPane.margin>
+            <Insets bottom="30.0" left="20.0" right="20.0" top="30.0" />
+         </GridPane.margin>
+         <children>
+            <Label alignment="TOP_LEFT" layoutX="14.0" layoutY="30.0" prefHeight="17.0" prefWidth="128.0" text="Erabiltzailea" />
+            <TextField layoutX="14.0" layoutY="57.0" prefHeight="10.0" prefWidth="391.0" promptText="Admin 123" />
+            <Label alignment="TOP_LEFT" layoutX="14.0" layoutY="93.0" prefHeight="17.0" prefWidth="128.0" text="Posta elektronikoa " />
+            <TextField layoutX="14.0" layoutY="118.0" prefHeight="10.0" prefWidth="391.0" promptText="admin2520@fpsanturtzibhi.com" />
+            <TextField layoutX="7.0" layoutY="184.0" prefHeight="101.0" prefWidth="464.0" promptText="Quezatzen naiz....." />
+            <Label alignment="TOP_LEFT" layoutX="14.0" layoutY="149.0" prefHeight="25.0" prefWidth="334.0" text="Idatzi hemen gertatzen zaizun arazoa " />
+         </children>
+         <opaqueInsets>
+            <Insets />
+         </opaqueInsets>
+      </Pane>
+      <Pane prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #e3e3e3;" GridPane.rowIndex="2" GridPane.rowSpan="2">
+         <children>
+            <TableView layoutX="14.0" layoutY="7.0" prefHeight="285.0" prefWidth="200.0">
+              <columns>
+                <TableColumn prefWidth="199.0" text="Erabiltzailea" />
+              </columns>
+            </TableView>
+            <Button layoutX="217.0" layoutY="35.0" mnemonicParsing="false" text="Button" />
+         </children>
+         <GridPane.margin>
+            <Insets bottom="25.0" left="20.0" right="15.0" top="50.0" />
+         </GridPane.margin>
+      </Pane>
+      <ImageView fitHeight="57.0" fitWidth="249.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="2" />
+      <Label prefHeight="29.0" prefWidth="225.0" text="BEZEROEN ARRETA" GridPane.halignment="CENTER" GridPane.rowIndex="2" GridPane.valignment="TOP">
+         <textFill>
+            <RadialGradient centerX="0.2" centerY="0.9142857142857143" radius="1.0">
+               <stops>
+                  <Stop color="BLACK" />
+                  <Stop color="RED" offset="1.0" />
+               </stops>
+            </RadialGradient>
+         </textFill>
+         <font>
+            <Font name="Impact" size="24.0" />
+         </font>
+      </Label>
+   </children>
+   <columnConstraints>
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="363.0" minWidth="10.0" prefWidth="318.0" />
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="363.0" minWidth="10.0" prefWidth="195.0" />
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="407.0" minWidth="10.0" prefWidth="318.0" />
+   </columnConstraints>
+   <rowConstraints>
+      <RowConstraints />
+      <RowConstraints maxHeight="84.0" minHeight="53.0" prefHeight="71.0" />
+      <RowConstraints maxHeight="222.0" minHeight="10.0" prefHeight="168.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="268.0" minHeight="10.0" prefHeight="214.0" vgrow="SOMETIMES" />
+   </rowConstraints>
+</GridPane>

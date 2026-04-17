@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.effect.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import java.lang.*?>
+<?import javafx.scene.layout.*?>
+
+<GridPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="440.0" prefWidth="835.0" style="-fx-background-color: #233142;" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1">
+  <columnConstraints>
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="363.0" minWidth="10.0" prefWidth="318.0" />
+      <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="363.0" minWidth="10.0" prefWidth="195.0" />
+    <ColumnConstraints halignment="CENTER" hgrow="SOMETIMES" maxWidth="407.0" minWidth="10.0" prefWidth="318.0" />
+  </columnConstraints>
+  <rowConstraints>
+    <RowConstraints />
+    <RowConstraints maxHeight="84.0" minHeight="53.0" prefHeight="71.0" />
+    <RowConstraints maxHeight="222.0" minHeight="10.0" prefHeight="168.0" vgrow="SOMETIMES" />
+      <RowConstraints maxHeight="268.0" minHeight="10.0" prefHeight="214.0" vgrow="SOMETIMES" />
+  </rowConstraints>
+   <children>
+      <ImageView fitHeight="51.0" fitWidth="288.0" pickOnBounds="true" preserveRatio="true" GridPane.rowIndex="1">
+         <image>
+            <Image url="@GameStop_Logo_(.png" />
+         </image>
+         <GridPane.margin>
+            <Insets top="10.0" />
+         </GridPane.margin>
+      </ImageView>
+      <Button mnemonicParsing="false" prefHeight="131.0" prefWidth="280.0" style="-fx-background-radius: 20; -fx-background-color: #e3e3e3;" text="BEZERO BERRIA ERREGISTRATU " GridPane.rowIndex="2">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Button mnemonicParsing="false" prefHeight="131.0" prefWidth="280.0" style="-fx-background-radius: 20; -fx-background-color: #e3e3e3;" text="BEZEROENTZAKO ARRETA " GridPane.rowIndex="3" />
+      <Button mnemonicParsing="false" prefHeight="131.0" prefWidth="280.0" style="-fx-background-radius: 20; -fx-background-color: #e3e3e3;" text="INBENTARIOA " GridPane.columnIndex="2" GridPane.rowIndex="2" />
+      <Button mnemonicParsing="false" prefHeight="131.0" prefWidth="280.0" style="-fx-background-radius: 20; -fx-background-color: #e3e3e3;" text="ERABILTZAILEAK BILATU " GridPane.columnIndex="2" GridPane.rowIndex="3" />
+      <Button alignment="TOP_CENTER" mnemonicParsing="false" prefHeight="338.0" prefWidth="173.0" style="-fx-background-radius: 8; -fx-background-color: #455d7a; -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 10 20; -fx-cursor: hand;" text="NOTIFIKAZIOAK" GridPane.columnIndex="1" GridPane.rowIndex="2" GridPane.rowSpan="2">
+         <contextMenu>
+            <ContextMenu>
+              <items>
+                <MenuItem mnemonicParsing="false" text="Unspecified Action" />
+              </items>
+            </ContextMenu>
+         </contextMenu>
+         <GridPane.margin>
+            <Insets top="-20.0" />
+         </GridPane.margin>
+         <padding>
+            <Insets top="15.0" />
+         </padding></Button>
+      <MenuBar prefHeight="25.0" prefWidth="417.0" style="-fx-background-radius: 20; -fx-background-color: #f95959;" GridPane.columnIndex="1" GridPane.columnSpan="2" GridPane.rowIndex="1">
+         <GridPane.margin>
+            <Insets left="40.0" right="80.0" />
+         </GridPane.margin>
+         <padding>
+            <Insets left="20.0" right="50.0" />
+         </padding>
+         <cursor>
+            <Cursor fx:constant="S_RESIZE" />
+         </cursor>
+         <menus>
+            <Menu mnemonicParsing="false" text="Inbent" />
+            <Menu mnemonicParsing="false" text="Bezro arreta" />
+            <Menu mnemonicParsing="false" text="Erab bilatu" />
+            <Menu mnemonicParsing="false" text="Bezro erregistraru" />
+         </menus>
+      </MenuBar>
+      <ImageView fitHeight="43.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true" GridPane.columnIndex="2" GridPane.halignment="RIGHT" GridPane.rowIndex="1">
+         <image>
+            <Image url="@../../../Downloads/usuario.png" />
+         </image>
+         <GridPane.margin>
+            <Insets right="20.0" top="5.0" />
+         </GridPane.margin>
+      </ImageView>
+   </children>
+</GridPane>
